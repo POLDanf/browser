@@ -1,0 +1,11 @@
+[package]
+name = "my-browser"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cxx = "1.0"         
+reqwest = "0.11"     
+
+[build-dependencies]
+cxx-build = "1.0"   
